@@ -1,0 +1,17 @@
+name = "AoC-2026"
+version = "0.1.0"
+license = "license"
+author = "Jacob Williams"
+maintainer = "jacobwilliams@users.noreply.github.com"
+copyright = "Copyright 2026, Jacob Williams"
+
+[build]
+auto-executables = true
+auto-examples = true
+auto-tests = true
+
+[library]
+source-dir = "src"
+
+[install]
+library = false
