@@ -581,7 +581,6 @@ function read_file_to_string(filename) result(str)
     end subroutine sort_ascending
 !****************************************************************
 
-
 !****************************************************************
 !>
 !  Sorts an integer array `ivec` in increasing order, carrying another array along with it.
