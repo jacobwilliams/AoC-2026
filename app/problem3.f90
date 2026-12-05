@@ -20,7 +20,6 @@ program main
               array(i,j+d)=='#' .and. &
               array(i+d,j+d)=='#') then
             isquares = isquares + 1
-            print*, 'Square found at: ', i, j
           end if
         end do
       end do
