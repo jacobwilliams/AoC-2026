@@ -10,6 +10,7 @@ program main
 
   call clk%tic()
 
+  ! part 2:
   open(unit=iunit, file='inputs/day2.txt', status='old')
   program = str_to_array(read_line(iunit))
   call go()
@@ -22,12 +23,10 @@ program main
   icounts(4) = count(program == 'g')
   icounts(5) = count(program == 'b')
   icounts(6) = count(program == 'v')
-
   program = repeat('r', icounts(1)) // repeat('v', icounts(6)) // repeat('b', icounts(5)) // &
             repeat('g', icounts(4)) // repeat('y', icounts(3)) // repeat('o', icounts(2))
   call go()
   print*, '2b', idist
-
 
   call clk%toc('2')
 
